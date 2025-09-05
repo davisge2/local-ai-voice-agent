@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(dir:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(venvScripts:*)",
+      "Bash(venv\\Scripts\\activate:*)",
+      "Bash(powershell:*)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models/**)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models\\stt/**)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models/**)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models/**)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models\\.cache\\huggingface\\download/**)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models\\stt\\.cache\\huggingface\\download/**)",
+      "Read(/C:\\Users\\davis\\Desktop\\ai_voice\\models\\.cache\\huggingface\\download/**)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

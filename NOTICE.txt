@@ -1,0 +1,38 @@
+Local AI Voice Agent - Business Edition
+Copyright (c) 2025
+
+This software includes the following third-party components:
+
+BUNDLED MODELS:
+Users must provide their own model files:
+
+- LLM Model Options:
+  * Meta-Llama-3.1-8B-Instruct (Llama 3.1 Community License - requires acceptance)
+  * Microsoft Phi-4 (MIT License) 
+  * Mistral 7B-Instruct v0.2 (Apache 2.0 License)
+  Download via: huggingface-cli or tools/download_models.py
+
+- Speech Recognition Model Options:
+  * Whisper Large-v3 (MIT License) - Primary recommendation
+  * Vosk models (Apache 2.0 License) - Legacy support
+  Download via: tools/download_models.py or manual commands in README
+
+DEPENDENCIES:
+- llama-cpp-python: MIT License
+- pywhispercpp: MIT License (Whisper.cpp Python bindings)
+- vosk: Apache 2.0 License (legacy STT support)
+- pyttsx3: Mozilla Public License 2.0
+- webrtcvad-wheels: BSD License
+- dateparser: BSD License
+- ics: Apache 2.0 License
+- sounddevice: MIT License
+- google-api-python-client: Apache 2.0 License
+- O365: Apache 2.0 License
+- huggingface_hub: Apache 2.0 License
+
+PRIVACY NOTICE:
+This application processes voice and text data entirely on your local machine.
+Calendar and email features connect only to Google and Microsoft official APIs
+using OAuth 2.0 authentication. No data is sent to third-party services.
+
+For complete license information, see individual package documentation.

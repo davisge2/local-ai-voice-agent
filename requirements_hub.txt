@@ -1,0 +1,2 @@
+# Model download dependencies
+huggingface_hub[cli]>=0.24.0

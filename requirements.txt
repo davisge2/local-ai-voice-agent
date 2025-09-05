@@ -1,0 +1,42 @@
+# Core local LLM
+llama-cpp-python==0.2.88
+
+# Offline voice (Whisper.cpp + VAD)
+pywhispercpp==1.3.3
+webrtcvad-wheels==2.0.14
+sounddevice==0.4.7
+pyttsx3==2.90
+
+# Legacy Vosk support (optional fallback)
+vosk==0.3.45
+
+# GUI & misc
+pillow==10.4.0
+
+# Google APIs (Calendar + optional Gmail send)
+google-api-python-client==2.138.0
+google-auth==2.33.0
+google-auth-oauthlib==1.2.1
+
+# Microsoft Graph (Outlook calendar + sendMail)
+O365==2.0.34
+
+# Natural language processing
+dateparser==1.2.2
+
+# Calendar file generation
+ics==0.7.2
+
+# Secure credential storage
+keyring==25.2.1
+pywin32==306; platform_system == "Windows"
+
+# System monitoring for auto-tuning
+psutil==6.1.1
+
+# Packaging
+pyinstaller==6.10.0
+
+# Config & paths
+appdirs==1.4.4
+python-dotenv==1.0.1
